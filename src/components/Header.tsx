@@ -36,7 +36,7 @@ export const Header = () => {
       <div className="container mx-auto px-4">
         <div className="flex h-16 items-center justify-between">
           <Link to="/" className="flex items-center space-x-2">
-            <span className="text-2xl font-bold font-heading text-primary">LovelyStore</span>
+            <span className="text-2xl font-bold font-heading text-primary">Store</span>
           </Link>
 
           {/* Desktop Navigation */}

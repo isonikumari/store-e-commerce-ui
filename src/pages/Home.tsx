@@ -16,7 +16,7 @@ const Home = () => {
           <div className="max-w-3xl mx-auto text-center space-y-8">
             <h1 className="text-4xl md:text-6xl font-bold font-heading text-foreground leading-tight animate-fade-in">
               Discover Amazing Products at
-              <span className="text-primary"> LovelyStore</span>
+              <span className="text-primary"> Store</span>
             </h1>
             <p className="text-lg md:text-xl text-muted-foreground animate-fade-in" style={{ animationDelay: '0.1s' }}>
               Shop the latest trends with unbeatable prices. Quality products delivered to your doorstep.

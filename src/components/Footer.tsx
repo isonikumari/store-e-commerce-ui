@@ -8,7 +8,7 @@ export const Footer = () => {
         <div className="grid grid-cols-1 md:grid-cols-4 gap-8">
           {/* Brand */}
           <div className="space-y-4">
-            <h3 className="text-xl font-bold font-heading text-primary">LovelyStore</h3>
+            <h3 className="text-xl font-bold font-heading text-primary">Store</h3>
             <p className="text-sm text-muted-foreground">
               Your one-stop shop for quality products and amazing deals.
             </p>
@@ -96,7 +96,7 @@ export const Footer = () => {
         </div>
 
         <div className="mt-8 pt-8 border-t border-border text-center text-sm text-muted-foreground">
-          <p>&copy; {new Date().getFullYear()} LovelyStore. All rights reserved.</p>
+          <p>&copy; {new Date().getFullYear()} Store. All rights reserved.</p>
         </div>
       </div>
     </footer>

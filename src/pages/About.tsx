@@ -45,11 +45,11 @@ const About = () => {
       <div className="container mx-auto px-4 max-w-6xl">
         {/* About Section */}
         <div className="mb-16">
-          <h1 className="text-4xl md:text-5xl font-bold font-heading mb-6">About LovelyStore</h1>
+          <h1 className="text-4xl md:text-5xl font-bold font-heading mb-6">About Store</h1>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
             <div className="space-y-4">
               <p className="text-lg text-muted-foreground">
-                Welcome to LovelyStore, your trusted destination for quality products at amazing prices. 
+                Welcome to Store, your trusted destination for quality products at amazing prices.
                 We're passionate about bringing you the best shopping experience with carefully curated 
                 items across multiple categories.
               </p>
@@ -60,7 +60,7 @@ const About = () => {
               </p>
               <p className="text-lg text-muted-foreground">
                 Our commitment to quality, fast shipping, and customer satisfaction sets us apart. 
-                Join thousands of happy customers who trust LovelyStore for their shopping needs.
+                Join thousands of happy customers who trust Store for their shopping needs.
               </p>
             </div>
             <div className="rounded-2xl overflow-hidden shadow-card-hover">
@@ -95,7 +95,7 @@ const About = () => {
                   <div>
                     <p className="font-medium">Email</p>
                     <a href="mailto:hello@lovelystore.com" className="text-muted-foreground hover:text-primary transition-smooth">
-                      hello@lovelystore.com
+                      hello@store.com
                     </a>
                   </div>
                 </div>
